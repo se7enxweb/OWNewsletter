@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/ownewsletter",
     "description": "Exponential extension for newsletters: mailing lists, subscription with email confirmation, editions as content, skins, queued sending by cron, personalization, click and read tracking, bounce handling, blacklist and CSV import and export.",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "keywords": [ "Exponential", "extension", "newsletter", "mailing list", "email", "subscription", "bounce", "tracking" ],
     "homepage": "https://github.com/se7enxweb/OWNewsletter",
     "license": "GPL-2.0-only",
@@ -26,9 +26,10 @@
     "prefer-stable": true,
     "require": {
         "php": ">=8.0",
-        "se7enxweb/exponential-legacy-installer": "^2.2"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
+        "exponential-extension-name": "ownewsletter",
         "ezpublish-legacy-extension-name": "ownewsletter",
         "installer-name": "ownewsletter"
     }
