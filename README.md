@@ -477,3 +477,5 @@ discontinued after about 18 years. Parts of it came from the CJW Newsletter
 extension by the CJW Network. The admin icons came from the Simplicio set by
 neurovit. 7x (<https://se7enx.com>) maintains OWNewsletter today for
 Exponential, the continuation of that legacy kernel.
+
+**Official status:** Officially Deprecated for Exponential 6 (replaced by se7enxweb/cjw_newsletter).

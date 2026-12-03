@@ -29,6 +29,7 @@
         "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
+        "exponential": { "status": "deprecated", "replaced-by": "se7enxweb/cjw_newsletter" },
         "exponential-extension-name": "ownewsletter",
         "ezpublish-legacy-extension-name": "ownewsletter",
         "installer-name": "ownewsletter"

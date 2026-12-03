@@ -2,7 +2,9 @@
 <software>
     <metadata>
         <name>OWNewsletter - Multi Channel Marketing</name>
-        <version>0.1.2</version>
+        <version>0.1.3</version>
+        <status>deprecated</status>
+        <replaced_by>se7enxweb/cjw_newsletter</replaced_by>
         <copyright>Copyright (C) 2013 - 2015 Open Wide; Copyright (C) 1998 - 2026 7x and the Exponential Foundation</copyright>
         <license>GNU General Public License v2.0</license>
         <info_url>https://github.com/se7enxweb/OWNewsletter</info_url>
